@@ -322,7 +322,7 @@
   .ix-statement:not(.is-palimpsest) .ix-statement__layer--before { display: none; }
   .ix-statement:not(.is-palimpsest) .ix-statement__layer--after { opacity: 1; }
 
-  /* ---- Three doors, each in its chapter's register ---- */
+  /* ---- Featured projects, each in its chapter's register ---- */
   .ix-work { background: var(--near-black); padding: var(--space-6) var(--space-3); }
   .ix-work__intro { text-align: center; margin-bottom: var(--space-4); }
   .ix-work__intro .cs-eyebrow { color: var(--slide-gold); }
@@ -381,6 +381,32 @@
   .ix-door--co .ix-door__sub { color: var(--sage); }
 
   @media (max-width: 760px) { .ix-doors { grid-template-columns: 1fr; } .ix-door { min-height: 0; } }
+
+  /* Ghosted Birds: an illustrated fourth door; the original trio stays intact. */
+  .ix-door--gb {
+    scroll-margin-top: 5rem;
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-3);
+    background: var(--deep-warm-grey);
+    border: 1px solid rgba(245,239,228,0.14);
+    color: var(--cream);
+    padding: var(--space-3);
+  }
+  .ix-door--gb .ix-door__eyebrow { color: var(--slide-amber); opacity: 1; }
+  .ix-door--gb .ix-door__sub { color: var(--slide-amber); opacity: 1; }
+  .ix-door__preview { display: block; width: 100%; height: auto; border-radius: var(--radius-slide); }
+  .ix-door__description { display: block; margin-top: var(--space-2); font-family: var(--font-body); font-size: var(--text-base); line-height: 1.65; }
+  .ix-door__action { display: inline-block; margin-top: var(--space-2); padding: 0.65rem 0; color: var(--slide-amber); font-family: var(--font-sans); font-size: var(--text-xs); letter-spacing: 0.08em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 0.3em; }
+  @media (max-width: 760px) {
+    .ix-door--gb { grid-template-columns: minmax(0, 1fr); padding: var(--space-2); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ix-door--gb { transition: none; }
+    .ix-door--gb:hover, .ix-door--gb:focus-visible { transform: none; }
+  }
 
   /* ---- Door apparition (added July 2026): a small image, native to
      each case study, that materialises near the cursor on hover — the
@@ -493,14 +519,14 @@
     </div>
   </section>
 
-  <!-- ============ 3. THREE DOORS - reading order Minor Deities,
-       Regulated Instruments, Botanica: the reflective journey, legible.
+  <!-- ============ 3. FEATURED PROJECTS - reading order Minor Deities,
+       Regulated Instruments, Botanica, Ghosted Birds: the reflective journey, legible.
        (Reordered July 2026; landing paragraph to follow, in SJC voice.)
        Apparition images added July 2026 — see data-apparition. ============ -->
   <section class="ix-work" id="work">
     <div class="ix-work__intro">
       <h2 class="cs-eyebrow">Explore my work</h2>
-      <p class="ix-work__line">Three connected projects asking what representation preserves, what it leaves out, and how people and living systems might speak back.</p>
+      <p class="ix-work__line">Four connected projects asking what representation preserves, what it leaves out, and how people and living systems might speak back.</p>
     </div>
     <div class="ix-doors">
       <a class="ix-door ix-door--ml" href="case-studies/magic-lantern.html" data-apparition="assets/images/landing/apparitions/minor-deities.png">
@@ -517,6 +543,16 @@
         <span class="ix-door__eyebrow">Critical data visualisation</span>
         <span class="ix-door__title">Botanica<span class="ix-door__title-note">(growing)</span></span>
         <span class="ix-door__sub">Is categorisation a synonym for containment?</span>
+      </a>
+      <a class="ix-door ix-door--gb" id="ghosted-birds" href="https://sjfc.github.io/birdwatching_ghosts/" aria-labelledby="ghosted-birds-title ghosted-birds-action">
+        <img class="ix-door__preview" src="assets/images/landing/ghosted-birds-tree.jpg" width="550" height="600" loading="lazy" decoding="async" alt="Ten illustrated birds perch among the branches of an engraved tree, with labels showing unequal numbers of research papers and a surrounding cloud of bird names.">
+        <span class="ix-door__content">
+          <span class="ix-door__eyebrow">Interactive visual essay</span>
+          <span class="ix-door__title" id="ghosted-birds-title">Ghosted Birds</span>
+          <span class="ix-door__sub">Attention is not a synonym for importance.</span>
+          <span class="ix-door__description">An interactive, research-led visual essay exploring how scientific attention shapes what we know about the natural world. Combining ornithological data, illustration and participatory design, Ghosted Birds makes inequalities in scientific research visible — and invites readers to question the values behind them.</span>
+          <span class="ix-door__action" id="ghosted-birds-action">Explore the full interactive essay <span aria-hidden="true">↗</span></span>
+        </span>
       </a>
     </div>
   </section>
