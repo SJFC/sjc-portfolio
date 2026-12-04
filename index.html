@@ -408,6 +408,33 @@
     .ix-door--gb:hover, .ix-door--gb:focus-visible { transform: none; }
   }
 
+  /* Writing (added December 2026): a fifth door in the same illustrated
+     form as Ghosted Birds, mirrored so the pair reads as a rhythm rather
+     than a repeat. Starling-indigo ground, curtain-fringe gold. */
+  .ix-door--wr {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-3);
+    background: #191B2C;
+    border: 1px solid rgba(245,239,228,0.14);
+    color: var(--cream);
+    padding: var(--space-3);
+  }
+  .ix-door--wr .ix-door__preview { order: 2; }
+  .ix-door--wr .ix-door__eyebrow { color: var(--slide-gold); opacity: 1; }
+  .ix-door--wr .ix-door__sub { color: var(--slide-gold); opacity: 1; }
+  .ix-door--wr .ix-door__action { color: var(--slide-gold); }
+  @media (max-width: 760px) {
+    .ix-door--wr { grid-template-columns: minmax(0, 1fr); padding: var(--space-2); }
+    .ix-door--wr .ix-door__preview { order: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ix-door--wr { transition: none; }
+    .ix-door--wr:hover, .ix-door--wr:focus-visible { transform: none; }
+  }
+
   /* ---- Door apparition (added July 2026): a small image, native to
      each case study, that materialises near the cursor on hover — the
      square's own artefact surfacing behind the title rather than a
@@ -552,6 +579,16 @@
           <span class="ix-door__sub">Attention is not a synonym for importance.</span>
           <span class="ix-door__description">An interactive, research-led visual essay exploring how scientific attention shapes what we know about the natural world. Combining ornithological data, illustration and participatory design, Ghosted Birds makes inequalities in scientific research visible — and invites readers to question the values behind them.</span>
           <span class="ix-door__action" id="ghosted-birds-action">Explore the full interactive essay <span aria-hidden="true">↗</span></span>
+        </span>
+      </a>
+      <a class="ix-door ix-door--wr" id="writing" href="writing/armature-or-cage.html" aria-labelledby="writing-title writing-action">
+        <img class="ix-door__preview" src="assets/images/writing/starling.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="A collage: a large starling stands on a dark blue mountain before an eighteenth-century astronomical calendar, framed by velvet theatre curtains with gold fringing.">
+        <span class="ix-door__content">
+          <span class="ix-door__eyebrow">Writing</span>
+          <span class="ix-door__title" id="writing-title">Armature or cage?</span>
+          <span class="ix-door__sub">Spreadsheet is not a synonym for neutrality.</span>
+          <span class="ix-door__description">Occasional essays on data, infrastructure and the systems that shape what institutions can know. The first asks how databases, inherited categories and measures such as POLAR frame our inquiry, and what a research infrastructure built for curiosity might look like.</span>
+          <span class="ix-door__action" id="writing-action">Read the essay <span aria-hidden="true">→</span></span>
         </span>
       </a>
     </div>

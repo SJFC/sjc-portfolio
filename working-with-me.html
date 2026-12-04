@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Working with me — Sarah-Jane Crowson</title>
+<meta name="description" content="Consultancy and commissions from Sarah-Jane Crowson: evaluation and analysis for small datasets, creative and participatory consultation, and data visualisation and research communication.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Working with me — Sarah-Jane Crowson">
+<meta property="og:description" content="Evaluation for small datasets, creative and participatory methods, and data visualisation for higher education, cultural organisations, charities and researchers.">
+<meta property="og:url" content="https://sarahjanecrowson.art/working-with-me.html">
+<meta property="og:image" content="https://sarahjanecrowson.art/assets/images/landing/ghosted-birds-tree.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<style>
+
+  /* ---- Working with me. Root level, so paths have no ../
+     The institutional register in daylight: cream ground, the same
+     opening grammar as About, and the plainest page on the site, on
+     purpose. Each offer is a door to the case study that evidences it. ---- */
+
+  body.wm-page { background: var(--cream); color: var(--navy); }
+
+  .wm-opening {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--cream);
+    padding: var(--space-6) var(--space-3) var(--space-4);
+    text-align: center;
+  }
+  .wm-opening .cs-eyebrow { color: var(--olive); }
+  .wm-opening__title {
+    font-size: clamp(2.2rem, 5vw, var(--text-2xl));
+    color: var(--navy);
+    margin: var(--space-2) auto;
+  }
+  .wm-opening__standfirst {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: var(--text-md);
+    color: var(--olive);
+    max-width: var(--measure);
+    margin: 0 auto;
+  }
+
+  .wm-section { padding: var(--space-5) var(--space-3); }
+  .wm-section--tinted { background: #EDE6D6; }
+  .wm-inner { max-width: var(--measure); margin: 0 auto; }
+  .wm-inner p + p { margin-top: 1.2em; }
+  .wm-inner .cs-eyebrow { color: var(--olive); }
+  .wm-inner h2 { font-size: var(--text-lg); color: var(--navy); margin-bottom: var(--space-2); }
+  em.mag { color: var(--magenta); font-style: italic; }
+
+  .wm-lead {
+    font-family: var(--font-display);
+    font-size: var(--text-md);
+    line-height: 1.4;
+  }
+  .wm-availability {
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--magenta);
+    margin-top: var(--space-3) !important;
+  }
+
+  /* ---- The three offers: text at reading measure, one image from the
+     work that evidences it, alternating sides. ---- */
+  .wm-offer {
+    display: grid;
+    grid-template-columns: minmax(0, var(--measure)) 13rem;
+    gap: var(--space-4);
+    max-width: calc(var(--measure) + 13rem + var(--space-4));
+    margin: 0 auto;
+    align-items: start;
+  }
+  .wm-offer--flip { grid-template-columns: 13rem minmax(0, var(--measure)); }
+  .wm-offer--flip .wm-offer__figure { order: -1; }
+  .wm-offer .cs-eyebrow { color: var(--olive); }
+  .wm-offer h2 { font-size: var(--text-lg); color: var(--navy); margin-bottom: var(--space-2); line-height: 1.15; }
+  .wm-offer p + p { margin-top: 1.2em; }
+  .wm-offer__figure { margin: 0; padding-top: var(--space-4); }
+  .wm-offer__figure img {
+    display: block;
+    width: 100%;
+    border-radius: 3px;
+    box-shadow: 0 0.8rem 2rem rgba(0,0,0,0.16);
+  }
+  .wm-offer__figure figcaption {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: var(--text-sm);
+    color: var(--olive);
+    text-align: center;
+    margin-top: var(--space-1);
+  }
+  .wm-uses {
+    margin-top: var(--space-3) !important;
+    padding-top: var(--space-2);
+    border-top: 1px solid color-mix(in srgb, var(--navy) 18%, transparent);
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    line-height: 1.7;
+    letter-spacing: 0.04em;
+    color: var(--warm-grey);
+  }
+  .wm-uses b {
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--olive);
+    margin-right: 0.6em;
+  }
+  .wm-offer a, .wm-inner a { color: var(--magenta); text-decoration: none; border-bottom: 1px solid currentColor; }
+
+  /* ---- Background: the coolest beat on the page, deliberately. ---- */
+  .wm-record { list-style: none; margin: var(--space-3) 0 0; padding: 0;
+    border-top: 1px solid color-mix(in srgb, var(--navy) 18%, transparent); }
+  .wm-record li {
+    display: grid;
+    grid-template-columns: 9rem 1fr;
+    gap: var(--space-2);
+    padding: 0.75em 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--navy) 18%, transparent);
+  }
+  .wm-record span {
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--warm-grey);
+    padding-top: 0.3em;
+  }
+
+  .wm-contact { text-align: center; }
+  .wm-contact .wm-inner h2 { margin-bottom: var(--space-2); }
+  .wm-contact__standfirst {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: var(--text-md);
+    color: var(--olive);
+  }
+  .wm-contact__links {
+    margin-top: var(--space-4);
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+  }
+  .wm-contact__links a {
+    color: var(--magenta);
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    margin: 0 0.6em;
+  }
+
+  @media (max-width: 760px) {
+    .wm-offer, .wm-offer--flip { grid-template-columns: 1fr; gap: var(--space-2); }
+    .wm-offer--flip .wm-offer__figure { order: 0; }
+    .wm-offer__figure { max-width: 14rem; padding-top: 0; }
+    .wm-record li { grid-template-columns: 1fr; gap: 0.2em; }
+  }
+
+</style>
+</head>
+<body class="wm-page">
+
+  <nav class="site-nav">
+    <a href="index.html" class="site-nav__name">Sarah-Jane Crowson</a>
+    <div class="site-nav__links">
+      <a href="index.html#work">Work</a>
+      <a href="about.html">About</a>
+      <a href="working-with-me.html">Working with me</a>
+    </div>
+  </nav>
+
+  <!-- ============ 1. TITLE — same opening grammar as About ============ -->
+  <header class="wm-opening">
+    <span class="cs-eyebrow">Researcher · Evaluator · Data Humanist · Artist</span>
+    <h1 class="wm-opening__title">Working with me</h1>
+    <p class="wm-opening__standfirst">Small is not a synonym for insignificant.</p>
+  </header>
+
+  <!-- ============ 2. WHO I WORK WITH ============ -->
+  <section class="wm-section">
+    <div class="wm-inner">
+      <p class="wm-lead">I help organisations turn complex evidence into decisions, strategy and stories people actually engage with.</p>
+      <p>I work with higher education providers, cultural organisations, charities and researchers. My background spans institutional research, evaluation, equality, access and participation, and regulatory evidence, and I combine analytical rigour with creative and participatory methods. I am most useful where the numbers are small, the stakes are high, and the people behind the data need to stay visible.</p>
+      <p class="wm-availability">Available for up to two days a week from January 2027</p>
+    </div>
+  </section>
+
+  <!-- ============ 3. OFFER: SMALL DATASETS ============ -->
+  <section class="wm-section wm-section--tinted">
+    <div class="wm-offer">
+      <div>
+        <span class="cs-eyebrow">Small datasets</span>
+        <h2>When the numbers are too small for a dashboard</h2>
+        <p>Small and specialist organisations are often asked to evidence their work with methods built for large ones. When a cohort is twenty people, a percentage can swing on a single person, and suppressed data can leave whole groups out of the picture.</p>
+        <p>I design evaluation and analysis that work at this scale: mixed-methods evidence, theory of change, careful interpretation of small cohorts in context, and honest reporting of what the data can and cannot say. I have authored an Access and Participation Plan and its theory of change, led a Teaching Excellence Framework contextual statement submission, and sat on the TEF pilot subject panel.</p>
+        <p class="wm-uses"><b>Often for</b>Access and Participation Plans and their evaluation · TEF evidence · evaluation frameworks · evidence and policy reviews · survey design and analysis</p>
+      </div>
+      <figure class="wm-offer__figure">
+        <a href="case-studies/botanica.html" style="border:0"><img src="assets/images/botanica/botanica-specimen-window.jpg" alt="A collage of orchids and pale engraved ferns behind misted glass, from the Botanica series."></a>
+        <figcaption><a href="case-studies/botanica.html" style="border:0;color:inherit">Botanica</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 4. OFFER: CREATIVE AND PARTICIPATORY METHODS ============ -->
+  <section class="wm-section">
+    <div class="wm-offer wm-offer--flip">
+      <div>
+        <span class="cs-eyebrow">Creative and participatory methods</span>
+        <h2>When you need to hear from people, not only about them</h2>
+        <p>Surveys tell you what you asked. Arts-based and participatory methods can bring out what you did not know to ask: the experiences, language and priorities that sit between the data points.</p>
+        <p>I design student and community consultations that people want to take part in, and I turn what they say into accounts that institutions can read, weigh and act on alongside their statistical evidence. <a href="case-studies/consultation.html"><em>Regulated Instruments</em></a> documents this practice in an equality consultation; <a href="case-studies/botanica.html"><em>Botanica</em></a> explores the same questions through a participatory installation.</p>
+        <p class="wm-uses"><b>Often for</b>Student voice and consultation · equality and inclusion work · intervention design · workshops, including critical approaches to AI</p>
+      </div>
+      <figure class="wm-offer__figure">
+        <a href="case-studies/consultation.html" style="border:0"><img src="assets/images/consultation/high-clouds-stage-3.jpg" alt="An erasure collage titled The High Clouds: a jellyfish drifts above a cloaked figure at sea, with surviving words such as twisted, tangled and skeleton."></a>
+        <figcaption><a href="case-studies/consultation.html" style="border:0;color:inherit">Regulated Instruments</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 5. OFFER: DATA VISUALISATION ============ -->
+  <section class="wm-section wm-section--tinted">
+    <div class="wm-offer">
+      <div>
+        <span class="cs-eyebrow">Data visualisation and research communication</span>
+        <h2>When the evidence needs to reach people</h2>
+        <p>Good research can stall at the report stage. I make evidence legible and engaging for the people who need it, whether that is a board, a funder, a community or the public: interactive visual essays, illustrated data stories, impact reporting and clear summaries for committees.</p>
+        <p><a href="https://sjfc.github.io/birdwatching_ghosts/"><em>Ghosted Birds</em></a>, an interactive visual essay built from published ornithological research, shows the approach: careful data interpretation, original illustration, editorial writing and openly AI-assisted web development.</p>
+        <p class="wm-uses"><b>Often for</b>Interactive data stories · visual essays · impact reports · research summaries · illustration for published work</p>
+      </div>
+      <figure class="wm-offer__figure">
+        <a href="https://sjfc.github.io/birdwatching_ghosts/" style="border:0"><img src="assets/images/landing/ghosted-birds-tree.jpg" alt="Ten illustrated birds perch among the branches of an engraved tree, with labels showing unequal numbers of research papers and a surrounding cloud of bird names."></a>
+        <figcaption><a href="https://sjfc.github.io/birdwatching_ghosts/" style="border:0;color:inherit">Ghosted Birds</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 6. BACKGROUND ============ -->
+  <section class="wm-section">
+    <div class="wm-inner">
+      <span class="cs-eyebrow">Background</span>
+      <h2>Experience behind the work</h2>
+      <p>More than ten years translating qualitative and quantitative evidence into strategy and practice, inside institutions and across the sector.</p>
+      <ul class="wm-record">
+        <li><span>2018 – present</span>Scholarship, Equality, Diversity and Inclusion Lead, Hereford College of Arts</li>
+        <li><span>2015 – 2018</span>Scholarship Development Manager, Association of Colleges Scholarship Project</li>
+        <li><span>Sector</span>TEF Pilot Subject Panel (2019) · Transforming Access and Student Outcomes working group · GuildHE EDI network</li>
+        <li><span>AI evaluation</span>Expert dataset contribution, including accepted contributions to Humanity’s Last Exam</li>
+        <li><span>Affiliations</span>Fellow of the Royal Society of Arts · Data Visualization Society member</li>
+      </ul>
+      <p style="margin-top:var(--space-3)"><a href="assets/Sarah-Jane-Crowson-Consultancy-CV.pdf">Download my consultancy CV (PDF)</a></p>
+    </div>
+  </section>
+
+  <!-- ============ 7. CONTACT ============ -->
+  <section class="wm-section wm-section--tinted wm-contact">
+    <div class="wm-inner">
+      <span class="cs-eyebrow">Get in touch</span>
+      <h2>Have evidence that needs to become something useful?</h2>
+      <p class="wm-contact__standfirst">Every project begins with an unpaid, no-obligation scoping conversation.</p>
+      <p>We will talk about what you need, what I would need to do the work well, roughly what it might involve in time and cost, and whether the right conditions exist on both sides. <a href="about.html">More about how I work</a>.</p>
+      <p class="wm-contact__links">
+        <a href="mailto:sarahjanecrowson@gmail.com?subject=Consultancy%20enquiry">Email</a> ·
+        <a href="https://www.linkedin.com/in/sarah-jane-crowson-01886174/">LinkedIn</a> ·
+        <a href="assets/Sarah-Jane-Crowson-Consultancy-CV.pdf">CV</a>
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-colophon">
+    <p>© Sarah-Jane Crowson · 2026</p>
+  </footer>
+
+  <script data-goatcounter="https://sjfc.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
